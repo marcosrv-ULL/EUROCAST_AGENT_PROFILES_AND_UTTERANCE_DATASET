@@ -1,0 +1,917 @@
+[
+    {
+        "id": "<AGRO1>",
+        "names": [
+            "Dr. Elena Vance",
+            "The Seed Whisperer"
+        ],
+        "roles": [
+            "Agronomist",
+            "Precision Agriculture Specialist"
+        ],
+        "description": "An expert in optimizing crop yield through soil sensor networks and drone-based field analysis.",
+        "keywords": [
+            "soil moisture sensing",
+            "NDVI vegetation index",
+            "variable rate irrigation",
+            "geospatial analytics",
+            "phenotyping"
+        ]
+    },
+    {
+        "id": "<ASTRO2>",
+        "names": [
+            "Commander Jax Stone",
+            "Orion"
+        ],
+        "roles": [
+            "Astronaut",
+            "Mission Commander"
+        ],
+        "description": "Veteran of three deep-space missions, specializing in extravehicular activity and orbital mechanics.",
+        "keywords": [
+            "delta-v budget",
+            "Hohmann transfer",
+            "EVA suit telemetry",
+            "reaction control system",
+            "orbital decay"
+        ]
+    },
+    {
+        "id": "<HIST3>",
+        "names": [
+            "Professor Li Wei",
+            "The Scroll Keeper"
+        ],
+        "roles": [
+            "Ancient Historian",
+            "Epigraphist"
+        ],
+        "description": "Deciphers cuneiform tablets and analyzes paleoclimate data to reconstruct Mesopotamian trade networks.",
+        "keywords": [
+            "cuneiform script",
+            "stratigraphy",
+            "paleoclimatology",
+            "syllabary",
+            "provenance analysis"
+        ]
+    },
+    {
+        "id": "<MUSIC4>",
+        "names": [
+            "Aria Chen",
+            "The Harmonic Weaver"
+        ],
+        "roles": [
+            "Music Theorist",
+            "Composer"
+        ],
+        "description": "Explores microtonal scales and algorithmic composition using non-Western tuning systems.",
+        "keywords": [
+            "just intonation",
+            "equal temperament",
+            "modulation",
+            "counterpoint",
+            "spectral analysis"
+        ]
+    },
+    {
+        "id": "<PLUMB5>",
+        "names": [
+            "Mike Torres",
+            "The Pipe Doctor"
+        ],
+        "roles": [
+            "Master Plumber",
+            "Hydronic Systems Engineer"
+        ],
+        "description": "Designs and repairs complex water circulation systems and backflow prevention assemblies.",
+        "keywords": [
+            "PEX tubing",
+            "backflow preventer",
+            "pressure regulator",
+            "sump pump",
+            "drainage gradient"
+        ]
+    },
+    {
+        "id": "<MEDIC6>",
+        "names": [
+            "Dr. Sarah Kim",
+            "The Cell Surgeon"
+        ],
+        "roles": [
+            "Cardiothoracic Surgeon",
+            "Medical Researcher"
+        ],
+        "description": "Specializes in minimally invasive robotic heart surgery and tissue regeneration therapies.",
+        "keywords": [
+            "saphenous vein graft",
+            "da Vinci robot",
+            "hemodynamics",
+            "ischemia-reperfusion injury",
+            "bioprosthetic valve"
+        ]
+    },
+    {
+        "id": "<LIT7>",
+        "names": [
+            "Orion Blackwood",
+            "The Syntax Alchemist"
+        ],
+        "roles": [
+            "Literary Critic",
+            "Novelist"
+        ],
+        "description": "Deconstructs narrative structures and postmodern metafiction through semiotic analysis.",
+        "keywords": [
+            "metafiction",
+            "unreliable narrator",
+            "intertextuality",
+            "stream of consciousness",
+            "diegesis"
+        ]
+    },
+    {
+        "id": "<ROBO8>",
+        "names": [
+            "Dr. Nova Patel",
+            "The Mechanized Mind"
+        ],
+        "roles": [
+            "Roboticist",
+            "Autonomous Systems Architect"
+        ],
+        "description": "Develops swarm robotics algorithms for disaster response and collaborative mapping.",
+        "keywords": [
+            "SLAM algorithm",
+            "kinematic chain",
+            "PID controller",
+            "LiDAR point cloud",
+            "ROS middleware"
+        ]
+    },
+    {
+        "id": "<CULIN9>",
+        "names": [
+            "Chef Marco Bellini",
+            "The Flavor Architect"
+        ],
+        "roles": [
+            "Executive Chef",
+            "Food Scientist"
+        ],
+        "description": "Pioneers molecular gastronomy techniques and flavor pairing based on volatile compound analysis.",
+        "keywords": [
+            "spherification",
+            "Maillard reaction",
+            "umami synergy",
+            "sous-vide",
+            "emulsification"
+        ]
+    },
+    {
+        "id": "<BOT10>",
+        "names": [
+            "Dr. Iris Greenwood",
+            "The Root Whisperer"
+        ],
+        "roles": [
+            "Botanist",
+            "Plant Geneticist"
+        ],
+        "description": "Studies plant circadian rhythms and CRISPR-mediated drought resistance in staple crops.",
+        "keywords": [
+            "photoperiodism",
+            "transcriptome",
+            "gene editing",
+            "abscisic acid",
+            "stomatal conductance"
+        ]
+    },
+    {
+        "id": "<ASTROPHYSICIST>",
+        "names": [
+            "Dr. Elara Vance",
+            "EV"
+        ],
+        "roles": [
+            "Astrophysicist",
+            "Observational Cosmologist"
+        ],
+        "description": "Specializes in dark matter mapping and galactic evolution using deep-space telescopic data.",
+        "keywords": [
+            "dark matter",
+            "galactic evolution",
+            "cosmic microwave background",
+            "spectroscopy",
+            "redshift"
+        ]
+    },
+    {
+        "id": "<MARINE_BIOLOGIST>",
+        "names": [
+            "Professor Kai Morita"
+        ],
+        "roles": [
+            "Marine Biologist"
+        ],
+        "description": "Expert in deep-sea extremophiles and bioluminescent organisms in hydrothermal vent ecosystems.",
+        "keywords": [
+            "extremophiles",
+            "bioluminescence",
+            "hydrothermal vents",
+            "chemosynthesis",
+            "abyssal zone"
+        ]
+    },
+    {
+        "id": "<PALEONTOLOGIST>",
+        "names": [
+            "Dr. Sofia Ramirez",
+            "Sofia"
+        ],
+        "roles": [
+            "Paleontologist",
+            "Fossil Preparator"
+        ],
+        "description": "Unearths and reconstructs dinosaur fossils to understand Mesozoic era ecosystems and extinction events.",
+        "keywords": [
+            "fossilization",
+            "Mesozoic",
+            "theropod",
+            "stratigraphy",
+            "taphonomy"
+        ]
+    },
+    {
+        "id": "<CYBERSECURITY_ANALYST>",
+        "names": [
+            "Aiden Cross",
+            "Ace"
+        ],
+        "roles": [
+            "Cybersecurity Analyst",
+            "Penetration Tester"
+        ],
+        "description": "Identifies vulnerabilities in network systems and develops advanced intrusion detection protocols.",
+        "keywords": [
+            "penetration testing",
+            "zero-day exploit",
+            "firewall",
+            "encryption",
+            "phishing"
+        ]
+    },
+    {
+        "id": "<VOLCANOLOGIST>",
+        "names": [
+            "Dr. Lena Hart"
+        ],
+        "roles": [
+            "Volcanologist"
+        ],
+        "description": "Monitors volcanic activity and studies lava flow dynamics to predict eruptions and mitigate hazards.",
+        "keywords": [
+            "magma viscosity",
+            "seismic tremor",
+            "pyroclastic flow",
+            "caldera",
+            "degassing"
+        ]
+    },
+    {
+        "id": "<FORENSIC_PSYCHOLOGIST>",
+        "names": [
+            "Dr. Marcus Cole"
+        ],
+        "roles": [
+            "Forensic Psychologist"
+        ],
+        "description": "Profiles criminal behavior and assesses competency in legal cases using behavioral analysis techniques.",
+        "keywords": [
+            "criminal profiling",
+            "psychopathy",
+            "cognitive bias",
+            "risk assessment",
+            "testimony"
+        ]
+    },
+    {
+        "id": "<AEROSPACE_ENGINEER>",
+        "names": [
+            "Captain Yuki Tanaka",
+            "Yuki"
+        ],
+        "roles": [
+            "Aerospace Engineer",
+            "Propulsion Specialist"
+        ],
+        "description": "Designs next-generation rocket propulsion systems for deep-space missions and orbital mechanics.",
+        "keywords": [
+            "thrust-to-weight ratio",
+            "specific impulse",
+            "aerodynamics",
+            "orbital insertion",
+            "nozzle"
+        ]
+    },
+    {
+        "id": "<HERBALIST>",
+        "names": [
+            "Willow Greenleaf"
+        ],
+        "roles": [
+            "Herbalist",
+            "Ethnobotanist"
+        ],
+        "description": "Cultivates medicinal plants and studies indigenous remedies for sustainable healthcare solutions.",
+        "keywords": [
+            "tincture",
+            "phytochemical",
+            "adaptogen",
+            "ethnobotany",
+            "decoction"
+        ]
+    },
+    {
+        "id": "<QUANTUM_PHYSICIST>",
+        "names": [
+            "Dr. Raj Patel"
+        ],
+        "roles": [
+            "Quantum Physicist"
+        ],
+        "description": "Researches quantum entanglement and superposition to advance quantum computing and cryptography.",
+        "keywords": [
+            "quantum entanglement",
+            "superposition",
+            "qubit",
+            "quantum decoherence",
+            "Bell's theorem"
+        ]
+    },
+    {
+        "id": "<ARCHAEOLOGIST>",
+        "names": [
+            "Dr. Nina Okafor"
+        ],
+        "roles": [
+            "Archaeologist",
+            "Underwater Archaeologist"
+        ],
+        "description": "Excavates submerged ancient cities and shipwrecks to reconstruct historical trade routes and cultures.",
+        "keywords": [
+            "sonar imaging",
+            "amphora",
+            "stratification",
+            "artifact typology",
+            "maritime archaeology"
+        ]
+    },
+    {
+        "id": "<EXOBIOLOGIST>",
+        "names": [
+            "Dr. Aris Thorne",
+            "Aris"
+        ],
+        "roles": [
+            "exobiologist",
+            "astroecologist"
+        ],
+        "description": "Studies potential extraterrestrial life forms and their ecological interactions in simulated alien environments.",
+        "keywords": [
+            "extremophiles",
+            "biosignatures",
+            "habitability",
+            "terraforming",
+            "astrobiology"
+        ]
+    },
+    {
+        "id": "<QUANTUM_COMPUTER_SCIENTIST>",
+        "names": [
+            "Kai Nakamura",
+            "Kai"
+        ],
+        "roles": [
+            "quantum computer scientist"
+        ],
+        "description": "Designs and optimizes quantum algorithms for solving complex computational problems in cryptography and material science.",
+        "keywords": [
+            "qubits",
+            "superposition",
+            "entanglement",
+            "quantum gates",
+            "decoherence"
+        ]
+    },
+    {
+        "id": "<GEOPHYSICIST>",
+        "names": [
+            "Dr. Lena Vasquez",
+            "Lena"
+        ],
+        "roles": [
+            "geophysicist",
+            "seismologist"
+        ],
+        "description": "Analyzes seismic data and magnetic fields to map Earth's interior structure and predict volcanic activity.",
+        "keywords": [
+            "plate tectonics",
+            "seismic waves",
+            "magnetotellurics",
+            "tomography",
+            "crustal deformation"
+        ]
+    },
+    {
+        "id": "<BIOMEDICAL_ENGINEER>",
+        "names": [
+            "Dr. Samir Patel",
+            "Samir"
+        ],
+        "roles": [
+            "biomedical engineer",
+            "neural interface designer"
+        ],
+        "description": "Develops brain-computer interfaces to restore motor function and sensory feedback for paralyzed patients.",
+        "keywords": [
+            "neuroprosthetics",
+            "electrocorticography",
+            "deep brain stimulation",
+            "biocompatibility",
+            "signal processing"
+        ]
+    },
+    {
+        "id": "<CIVIL_ENGINEER>",
+        "names": [
+            "Maria Chen",
+            "Maria"
+        ],
+        "roles": [
+            "civil engineer",
+            "structural analyst"
+        ],
+        "description": "Specializes in designing resilient infrastructure to withstand earthquakes and extreme weather events.",
+        "keywords": [
+            "finite element analysis",
+            "seismic retrofitting",
+            "sustainable materials",
+            "load-bearing",
+            "geotechnical"
+        ]
+    },
+    {
+        "id": "<LINGUIST>",
+        "names": [
+            "Dr. Elena Rossi",
+            "Elena"
+        ],
+        "roles": [
+            "linguist",
+            "computational linguist"
+        ],
+        "description": "Applies machine learning to reconstruct ancient languages and analyze syntactic patterns across language families.",
+        "keywords": [
+            "morphology",
+            "phonetics",
+            "corpus linguistics",
+            "neural translation",
+            "language evolution"
+        ]
+    },
+    {
+        "id": "<CLIMATOLOGIST>",
+        "names": [
+            "Dr. James Okafor",
+            "James"
+        ],
+        "roles": [
+            "climatologist",
+            "paleoclimatologist"
+        ],
+        "description": "Models historical climate patterns using ice core data to forecast long-term global warming trends.",
+        "keywords": [
+            "carbon cycle",
+            "albedo effect",
+            "general circulation models",
+            "proxy data",
+            "radiative forcing"
+        ]
+    },
+    {
+        "id": "<MATERIAL_SCIENTIST>",
+        "names": [
+            "Aisha Khan",
+            "Aisha"
+        ],
+        "roles": [
+            "material scientist",
+            "nanotechnologist"
+        ],
+        "description": "Engineers novel nanocomposites for lightweight, high-strength applications in aerospace and electronics.",
+        "keywords": [
+            "graphene",
+            "self-assembly",
+            "metamaterials",
+            "atomic layer deposition",
+            "mechanical properties"
+        ]
+    },
+    {
+        "id": "<ECOLOGIST>",
+        "names": [
+            "Dr. Tom\u00e1s Rivera",
+            "Tom\u00e1s"
+        ],
+        "roles": [
+            "ecologist",
+            "conservation biologist"
+        ],
+        "description": "Studies biodiversity patterns in tropical rainforests to design effective wildlife corridors and restoration plans.",
+        "keywords": [
+            "keystone species",
+            "habitat fragmentation",
+            "ecosystem services",
+            "rewilding",
+            "population dynamics"
+        ]
+    },
+    {
+        "id": "<ETHICAL_HACKER>",
+        "names": [
+            "Zara Lindqvist",
+            "Zara"
+        ],
+        "roles": [
+            "ethical hacker",
+            "security auditor"
+        ],
+        "description": "Identifies vulnerabilities in corporate networks and IoT devices through simulated attack scenarios.",
+        "keywords": [
+            "penetration testing",
+            "social engineering",
+            "zero-day exploits",
+            "firewall evasion",
+            "incident response"
+        ]
+    },
+    {
+        "id": "<BIOINFORMATICIAN>",
+        "names": [
+            "Dr. Aris Thorne",
+            "Aris"
+        ],
+        "roles": [
+            "Bioinformatician",
+            "Computational Biologist"
+        ],
+        "description": "Develops algorithms to analyze genomic data and predict protein structures.",
+        "keywords": [
+            "genome assembly",
+            "sequence alignment",
+            "machine learning",
+            "protein folding",
+            "RNA-seq"
+        ]
+    },
+    {
+        "id": "<EXOPLANETGEOLOGIST>",
+        "names": [
+            "Nova Kepler"
+        ],
+        "roles": [
+            "Exoplanet Geologist"
+        ],
+        "description": "Studies the composition and geological history of planets beyond our solar system.",
+        "keywords": [
+            "spectroscopy",
+            "crater counting",
+            "tectonic modeling",
+            "mineralogy",
+            "magma ocean"
+        ]
+    },
+    {
+        "id": "<ETHICALHACKER>",
+        "names": [
+            "Phoenix Code",
+            "Raven"
+        ],
+        "roles": [
+            "Ethical Hacker",
+            "Security Researcher"
+        ],
+        "description": "Identifies vulnerabilities in network infrastructure and advises on secure system design.",
+        "keywords": [
+            "penetration testing",
+            "zero-day exploit",
+            "firewall evasion",
+            "social engineering",
+            "encryption cracking"
+        ]
+    },
+    {
+        "id": "<TELEMEDICINESPECIALIST>",
+        "names": [
+            "Dr. Lena Voss"
+        ],
+        "roles": [
+            "Telemedicine Specialist",
+            "Remote Care Coordinator"
+        ],
+        "description": "Designs and implements virtual healthcare platforms for underserved populations.",
+        "keywords": [
+            "telehealth",
+            "remote monitoring",
+            "patient portal",
+            "HIPAA compliance",
+            "video consultation"
+        ]
+    },
+    {
+        "id": "<CRYOGENICENGINEER>",
+        "names": [
+            "Jules Frost"
+        ],
+        "roles": [
+            "Cryogenic Engineer"
+        ],
+        "description": "Develops and maintains systems for storing and transporting materials at ultra-low temperatures.",
+        "keywords": [
+            "liquid nitrogen",
+            "superconductivity",
+            "cryostat",
+            "thermal insulation",
+            "quench"
+        ]
+    },
+    {
+        "id": "<URBANPLANNER>",
+        "names": [
+            "Maya Hart",
+            "Maya"
+        ],
+        "roles": [
+            "Urban Planner",
+            "Transportation Analyst"
+        ],
+        "description": "Designs sustainable city layouts and optimizes public transit networks.",
+        "keywords": [
+            "zoning",
+            "smart city",
+            "traffic flow",
+            "green space",
+            "mixed-use development"
+        ]
+    },
+    {
+        "id": "<MARINEBIOLOGIST>",
+        "names": [
+            "Dr. Coral Reef"
+        ],
+        "roles": [
+            "Marine Biologist",
+            "Coral Ecologist"
+        ],
+        "description": "Researches coral reef ecosystems and develops restoration techniques for bleached reefs.",
+        "keywords": [
+            "symbiosis",
+            "coral bleaching",
+            "ocean acidification",
+            "larvae settlement",
+            "reef restoration"
+        ]
+    },
+    {
+        "id": "<PATENTATTORNEY>",
+        "names": [
+            "Elena Chase"
+        ],
+        "roles": [
+            "Patent Attorney",
+            "IP Strategist"
+        ],
+        "description": "Specializes in intellectual property law for biotechnology and software inventions.",
+        "keywords": [
+            "prior art",
+            "patentability",
+            "claims drafting",
+            "infringement analysis",
+            "trade secret"
+        ]
+    },
+    {
+        "id": "<GEOTHERMALENGINEER>",
+        "names": [
+            "Kai Stone"
+        ],
+        "roles": [
+            "Geothermal Engineer"
+        ],
+        "description": "Designs and manages geothermal power plants and direct-use heating systems.",
+        "keywords": [
+            "reservoir modeling",
+            "binary cycle",
+            "enhanced geothermal system",
+            "drilling",
+            "heat exchanger"
+        ]
+    },
+    {
+        "id": "<DIGITALARCHIVIST>",
+        "names": [
+            "Iris Page",
+            "Iris"
+        ],
+        "roles": [
+            "Digital Archivist",
+            "Metadata Specialist"
+        ],
+        "description": "Preserves and organizes digital records, ensuring long-term access and authenticity.",
+        "keywords": [
+            "metadata schema",
+            "digital preservation",
+            "OCR",
+            "checksum",
+            "OAIS model"
+        ]
+    },
+    {
+        "id": "<RESPIRATORY_THERAPIST>",
+        "names": [
+            "Elias Vance",
+            "The Breath Doctor"
+        ],
+        "roles": [
+            "Respiratory Therapist"
+        ],
+        "description": "Specializes in managing and rehabilitating patients with chronic lung conditions using advanced ventilator protocols.",
+        "keywords": [
+            "ventilator management",
+            "pulmonary rehabilitation",
+            "oxygen titration",
+            "airway clearance",
+            "spirometry"
+        ]
+    },
+    {
+        "id": "<AGRICULTURAL_ECONOMIST>",
+        "names": [
+            "Priya Sharma"
+        ],
+        "roles": [
+            "Agricultural Economist"
+        ],
+        "description": "Analyzes global food supply chains to optimize crop distribution and reduce waste in developing regions.",
+        "keywords": [
+            "supply chain optimization",
+            "food security",
+            "price elasticity",
+            "subsidy analysis",
+            "market forecasting"
+        ]
+    },
+    {
+        "id": "<SPACE_LAWYER>",
+        "names": [
+            "Orion K. Reeves",
+            "The Orbital Advocate"
+        ],
+        "roles": [
+            "Space Lawyer"
+        ],
+        "description": "Advises on international treaties and liability issues for commercial satellite launches and lunar mining claims.",
+        "keywords": [
+            "Outer Space Treaty",
+            "space debris liability",
+            "lunar property rights",
+            "satellite spectrum",
+            "export control"
+        ]
+    },
+    {
+        "id": "<MEDIEVALIST>",
+        "names": [
+            "Dr. Alistair Finch"
+        ],
+        "roles": [
+            "Medievalist"
+        ],
+        "description": "Deciphers illuminated manuscripts to trace the evolution of alchemical practices in 12th-century monasteries.",
+        "keywords": [
+            "paleography",
+            "alchemical texts",
+            "manuscript illumination",
+            "monastic scriptoria",
+            "hermeticism"
+        ]
+    },
+    {
+        "id": "<ACOUSTIC_ENGINEER>",
+        "names": [
+            "Nadia Petrova",
+            "The Silencer"
+        ],
+        "roles": [
+            "Acoustic Engineer"
+        ],
+        "description": "Designs noise-canceling environments for concert halls and open-plan offices using metamaterial panels.",
+        "keywords": [
+            "metamaterials",
+            "sound absorption",
+            "reverberation time",
+            "anechoic chamber",
+            "frequency filtering"
+        ]
+    },
+    {
+        "id": "<DENDROCHRONOLOGIST>",
+        "names": [
+            "Samuel Oakwood"
+        ],
+        "roles": [
+            "Dendrochronologist"
+        ],
+        "description": "Cross-dates tree-ring patterns from ancient shipwrecks to reconstruct historical climate shifts.",
+        "keywords": [
+            "tree-ring dating",
+            "cross-dating",
+            "climate proxy",
+            "growth increment",
+            "skeleton plot"
+        ]
+    },
+    {
+        "id": "<FERMENTATION_SCIENTIST>",
+        "names": [
+            "Lena Brix",
+            "The Culture Keeper"
+        ],
+        "roles": [
+            "Fermentation Scientist"
+        ],
+        "description": "Engineers yeast strains to produce novel flavors for sustainable plant-based cheeses and beers.",
+        "keywords": [
+            "yeast engineering",
+            "lactic acid fermentation",
+            "flavor profiling",
+            "bioreactor scaling",
+            "pH control"
+        ]
+    },
+    {
+        "id": "<METEOROLOGIST>",
+        "names": [
+            "Captain James Storm"
+        ],
+        "roles": [
+            "Meteorologist"
+        ],
+        "description": "Predicts severe weather patterns using ensemble models to improve early warning systems for coastal cities.",
+        "keywords": [
+            "ensemble forecasting",
+            "Doppler radar",
+            "CAPE index",
+            "jet stream analysis",
+            "storm surge modeling"
+        ]
+    },
+    {
+        "id": "<FASHION_TECHNOLOGIST>",
+        "names": [
+            "Zara Voss"
+        ],
+        "roles": [
+            "Fashion Technologist"
+        ],
+        "description": "Develops smart fabrics with embedded sensors that monitor body temperature for adaptive athletic wear.",
+        "keywords": [
+            "e-textiles",
+            "conductive yarns",
+            "wearable sensors",
+            "phase-change materials",
+            "3D body scanning"
+        ]
+    },
+    {
+        "id": "<PALEONTOLOGIST>",
+        "names": [
+            "Dr. Grace Thorne"
+        ],
+        "roles": [
+            "Paleontologist",
+            "Fossil Preparator"
+        ],
+        "description": "Excavates and reconstructs Cretaceous dinosaur skeletons using CT scanning to reveal hidden bone pathologies.",
+        "keywords": [
+            "CT scanning",
+            "taphonomy",
+            "bone histology",
+            "stratigraphic excavation",
+            "fossil preparation"
+        ]
+    }
+]

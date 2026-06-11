@@ -1,0 +1,9 @@
+Model,Scene_Size,Accuracy,Mean_Latency,P50_Latency,P90_Latency,P99_Latency
+Zero-Shot NLI,3,86.28,35.63,35.3,41.86,50.77
+Custom Ranker,3,89.53,6.71,6.4,6.8,12.51
+Zero-Shot NLI,5,83.23,57.28,56.41,66.54,79.1
+Custom Ranker,5,88.27,7.17,7.06,7.53,8.55
+Zero-Shot NLI,10,76.34,110.52,108.33,129.69,152.18
+Custom Ranker,10,87.34,8.93,8.83,9.49,11.26
+Zero-Shot NLI,20,70.05,220.2,216.55,254.6,305.2
+Custom Ranker,20,84.49,12.44,12.33,13.39,15.8

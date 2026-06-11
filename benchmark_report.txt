@@ -1,0 +1,170 @@
+CONVERSATIONAL RANKER BENCHMARK REPORT
+======================================
+
+==================================================
+ RESULTS: Zero-Shot NLI | SCENE SIZE: 3 
+==================================================
+[English - Vocatives] Accuracy:  88.0% | Samples: 150
+[English - Role] Accuracy:  86.0% | Samples: 150
+[English - Description] Accuracy:  81.8% | Samples: 154
+[English - Keywords] Accuracy:  89.8% | Samples: 157
+[English - Continuity] Accuracy:  82.6% | Samples: 149
+[Spanish - Vocatives] Accuracy:  87.9% | Samples: 149
+[Spanish - Role] Accuracy:  87.3% | Samples: 150
+[Spanish - Description] Accuracy:  86.6% | Samples: 149
+[Spanish - Keywords] Accuracy:  90.7% | Samples: 150
+[Spanish - Continuity] Accuracy:  82.1% | Samples: 151
+--------------------------------------------------
+OVERALL Accuracy : 86.3%
+OVERALL Latency  : Mean: 35.63 ms
+                   p50:  35.30 ms
+                   p90:  41.86 ms
+                   p99:  50.77 ms
+==================================================
+
+==================================================
+ RESULTS: Custom Ranker | SCENE SIZE: 3 
+==================================================
+[English - Vocatives] Accuracy:  90.0% | Samples: 150
+[English - Role] Accuracy:  91.3% | Samples: 150
+[English - Description] Accuracy:  87.0% | Samples: 154
+[English - Keywords] Accuracy:  87.3% | Samples: 157
+[English - Continuity] Accuracy:  92.6% | Samples: 149
+[Spanish - Vocatives] Accuracy:  91.3% | Samples: 149
+[Spanish - Role] Accuracy:  92.0% | Samples: 150
+[Spanish - Description] Accuracy:  87.9% | Samples: 149
+[Spanish - Keywords] Accuracy:  89.3% | Samples: 150
+[Spanish - Continuity] Accuracy:  86.8% | Samples: 151
+--------------------------------------------------
+OVERALL Accuracy : 89.5%
+OVERALL Latency  : Mean: 6.71 ms
+                   p50:  6.40 ms
+                   p90:  6.80 ms
+                   p99:  12.51 ms
+==================================================
+
+==================================================
+ RESULTS: Zero-Shot NLI | SCENE SIZE: 5 
+==================================================
+[English - Vocatives] Accuracy:  86.0% | Samples: 150
+[English - Role] Accuracy:  82.0% | Samples: 150
+[English - Description] Accuracy:  77.9% | Samples: 154
+[English - Keywords] Accuracy:  86.6% | Samples: 157
+[English - Continuity] Accuracy:  77.2% | Samples: 149
+[Spanish - Vocatives] Accuracy:  87.2% | Samples: 149
+[Spanish - Role] Accuracy:  84.0% | Samples: 150
+[Spanish - Description] Accuracy:  83.9% | Samples: 149
+[Spanish - Keywords] Accuracy:  87.3% | Samples: 150
+[Spanish - Continuity] Accuracy:  80.1% | Samples: 151
+--------------------------------------------------
+OVERALL Accuracy : 83.2%
+OVERALL Latency  : Mean: 57.28 ms
+                   p50:  56.41 ms
+                   p90:  66.54 ms
+                   p99:  79.10 ms
+==================================================
+
+==================================================
+ RESULTS: Custom Ranker | SCENE SIZE: 5 
+==================================================
+[English - Vocatives] Accuracy:  88.7% | Samples: 150
+[English - Role] Accuracy:  88.7% | Samples: 150
+[English - Description] Accuracy:  86.4% | Samples: 154
+[English - Keywords] Accuracy:  85.4% | Samples: 157
+[English - Continuity] Accuracy:  91.9% | Samples: 149
+[Spanish - Vocatives] Accuracy:  89.3% | Samples: 149
+[Spanish - Role] Accuracy:  90.7% | Samples: 150
+[Spanish - Description] Accuracy:  87.9% | Samples: 149
+[Spanish - Keywords] Accuracy:  88.0% | Samples: 150
+[Spanish - Continuity] Accuracy:  86.1% | Samples: 151
+--------------------------------------------------
+OVERALL Accuracy : 88.3%
+OVERALL Latency  : Mean: 7.17 ms
+                   p50:  7.06 ms
+                   p90:  7.53 ms
+                   p99:  8.55 ms
+==================================================
+
+==================================================
+ RESULTS: Zero-Shot NLI | SCENE SIZE: 10 
+==================================================
+[English - Vocatives] Accuracy:  78.7% | Samples: 150
+[English - Role] Accuracy:  79.3% | Samples: 150
+[English - Description] Accuracy:  71.4% | Samples: 154
+[English - Keywords] Accuracy:  80.9% | Samples: 157
+[English - Continuity] Accuracy:  71.8% | Samples: 149
+[Spanish - Vocatives] Accuracy:  79.9% | Samples: 149
+[Spanish - Role] Accuracy:  76.0% | Samples: 150
+[Spanish - Description] Accuracy:  70.5% | Samples: 149
+[Spanish - Keywords] Accuracy:  80.0% | Samples: 150
+[Spanish - Continuity] Accuracy:  74.8% | Samples: 151
+--------------------------------------------------
+OVERALL Accuracy : 76.3%
+OVERALL Latency  : Mean: 110.52 ms
+                   p50:  108.33 ms
+                   p90:  129.69 ms
+                   p99:  152.18 ms
+==================================================
+
+==================================================
+ RESULTS: Custom Ranker | SCENE SIZE: 10 
+==================================================
+[English - Vocatives] Accuracy:  88.0% | Samples: 150
+[English - Role] Accuracy:  90.0% | Samples: 150
+[English - Description] Accuracy:  85.1% | Samples: 154
+[English - Keywords] Accuracy:  84.7% | Samples: 157
+[English - Continuity] Accuracy:  92.6% | Samples: 149
+[Spanish - Vocatives] Accuracy:  87.2% | Samples: 149
+[Spanish - Role] Accuracy:  90.0% | Samples: 150
+[Spanish - Description] Accuracy:  87.2% | Samples: 149
+[Spanish - Keywords] Accuracy:  83.3% | Samples: 150
+[Spanish - Continuity] Accuracy:  85.4% | Samples: 151
+--------------------------------------------------
+OVERALL Accuracy : 87.3%
+OVERALL Latency  : Mean: 8.93 ms
+                   p50:  8.83 ms
+                   p90:  9.49 ms
+                   p99:  11.26 ms
+==================================================
+
+==================================================
+ RESULTS: Zero-Shot NLI | SCENE SIZE: 20 
+==================================================
+[English - Vocatives] Accuracy:  76.7% | Samples: 150
+[English - Role] Accuracy:  69.3% | Samples: 150
+[English - Description] Accuracy:  66.2% | Samples: 154
+[English - Keywords] Accuracy:  76.4% | Samples: 157
+[English - Continuity] Accuracy:  65.1% | Samples: 149
+[Spanish - Vocatives] Accuracy:  75.8% | Samples: 149
+[Spanish - Role] Accuracy:  71.3% | Samples: 150
+[Spanish - Description] Accuracy:  62.4% | Samples: 149
+[Spanish - Keywords] Accuracy:  75.3% | Samples: 150
+[Spanish - Continuity] Accuracy:  61.6% | Samples: 151
+--------------------------------------------------
+OVERALL Accuracy : 70.0%
+OVERALL Latency  : Mean: 220.20 ms
+                   p50:  216.55 ms
+                   p90:  254.60 ms
+                   p99:  305.20 ms
+==================================================
+
+==================================================
+ RESULTS: Custom Ranker | SCENE SIZE: 20 
+==================================================
+[English - Vocatives] Accuracy:  87.3% | Samples: 150
+[English - Role] Accuracy:  84.7% | Samples: 150
+[English - Description] Accuracy:  83.1% | Samples: 154
+[English - Keywords] Accuracy:  81.5% | Samples: 157
+[English - Continuity] Accuracy:  88.6% | Samples: 149
+[Spanish - Vocatives] Accuracy:  85.2% | Samples: 149
+[Spanish - Role] Accuracy:  86.7% | Samples: 150
+[Spanish - Description] Accuracy:  83.9% | Samples: 149
+[Spanish - Keywords] Accuracy:  81.3% | Samples: 150
+[Spanish - Continuity] Accuracy:  82.8% | Samples: 151
+--------------------------------------------------
+OVERALL Accuracy : 84.5%
+OVERALL Latency  : Mean: 12.44 ms
+                   p50:  12.33 ms
+                   p90:  13.39 ms
+                   p99:  15.80 ms
+==================================================
